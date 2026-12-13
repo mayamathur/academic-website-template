@@ -61,7 +61,7 @@
   text: "Hughes-Noehrer L, Parkes MJ, Stewart A, Wilson AJ, Collins GS, Riley RD, <u>Mathur MB</u>, Fox MP, Islam N, Zivich PN, Feeney T (in press). Code sharing in healthcare research: a practical guide and recommendations for good practice. <strong>BMJ.</strong>"
   year: 2026
   type: "methods"
-  authorship: "middle"
+  authorship: "middle" 
   maya_led: false
   status: "accepted"
   journal_url: 
